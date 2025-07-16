@@ -1,0 +1,24 @@
+Active Scrolls in backend-research
+Scroll	Purpose
+BLEIU-affiliateSources.md	Unified affiliate matrix for travel, therapy, dining, music, GPS, and more
+BLEIU-assetLicensing.md	Smart licensing tiers + blockchain token generation for creative assets
+BLEIU-manifesto.md	Philosophical backbone of BLEIU system—art meets restoration
+BLEIU-prompts.md	Stored invocations and voice prompt structures
+BLEIU-referralEngine.js	Dynamic recommendations based on seal, location, vault level
+BLEIU-visualLicensing.md	Visual artifact rules, watermarking, and opt-in logic
+GLP-journal.md	Archive of lineage journeys and match rituals
+djCompensationLedger.md	Royalty splits and vault-linked DJ mix tracking
+emotional-behavioral-cognitive.md	Mapping of emotion seals to behavior clusters
+emotionalSeals.md	Core registry of BLEIU emotional archetypes
+family-restoration-mapping.md	Structured lineage healing flow
+glyphLevels.json	Glyphic progression map for vault ascension
+matchMemory-template.html	Frontend template for couple story display
+memoryMixes.md	Soundtrack registry with vault-linked emotion
+muralComposer.js	Generates glyph murals from match and lineage data
+musicLibrarySources.md	External music source references
+playlistTherapy.md	Sound ritual logic and healing curves
+playlistThreads.md	Match-linked audio threads
+safeMeetingMap.js	Emotion-seal based location + affiliate routing
+safeMeetingUPMap.js	GPS relay and photo-auth safety check-in system
+sealEvolution.js	Emotion seal maturity tracker and vault overlay engine
+therapeuticGlyphs.md	Symbol-to-healing interpretation library
